@@ -59,6 +59,10 @@ Lead Rating ≠ Task Priority. Task Priority remained Normal in the demonstrated
 
 *Synthetic Leads created during functional testing.*
 
+![Salesforce Lead Rating](../assets/salesforce-lead-rating.png)
+
+*Synthetic Lead detail (Emily Carter) with Lead Rating set to Hot.*
+
 ## New vs existing patient handling
 
 | Patient type | Behavior |

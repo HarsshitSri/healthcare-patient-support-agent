@@ -8,6 +8,7 @@ Public-safe screenshots used by this repository live in [`../assets/`](../assets
 | `../assets/agent-chat.png` | Grounded knowledge-base Q&A example |
 | `../assets/agent-chat-safety.png` | Unsupported / nonsensical prompt handled without invented medical treatment |
 | `../assets/salesforce-lead.png` | Salesforce Leads report with synthetic patient examples |
+| `../assets/salesforce-lead-rating.png` | Lead detail showing Lead Rating (Hot) for a synthetic patient |
 | `../assets/salesforce-integration.png` | Tars Salesforce connection with Create lead and Create task enabled |
 | `../assets/retrieval-evaluation.png` | Retrieval experiment results for Vector search |
 

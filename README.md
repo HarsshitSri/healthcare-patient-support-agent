@@ -95,6 +95,10 @@ Lead Rating is the lead-quality field. Task Priority is a separate Task field an
 
 *Salesforce Leads created from synthetic appointment-request tests (example.com addresses).*
 
+![Salesforce Lead detail showing Hot Lead Rating for synthetic patient Emily Carter](assets/salesforce-lead-rating.png)
+
+*Lead detail for synthetic patient Emily Carter with Lead Rating set to Hot.*
+
 ## Retrieval Evaluation
 
 A fixed retrieval evaluation set was used to compare configurations honestly—not to claim end-to-end chat accuracy.
@@ -200,6 +204,7 @@ More detail: [docs/safety-and-design.md](docs/safety-and-design.md) · [docs/imp
 | [assets/agent-chat.png](assets/agent-chat.png) | Grounded knowledge-base Q&A |
 | [assets/agent-chat-safety.png](assets/agent-chat-safety.png) | Conservative handling of unsupported / nonsense prompts |
 | [assets/salesforce-lead.png](assets/salesforce-lead.png) | Synthetic Leads created in Salesforce |
+| [assets/salesforce-lead-rating.png](assets/salesforce-lead-rating.png) | Lead Rating (Hot) on a synthetic Lead |
 | [assets/salesforce-integration.png](assets/salesforce-integration.png) | Salesforce Create lead / Create task configuration |
 | [assets/retrieval-evaluation.png](assets/retrieval-evaluation.png) | Vector-search retrieval benchmark results |
 
